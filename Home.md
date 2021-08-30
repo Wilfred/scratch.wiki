@@ -1,4 +1,4 @@
 | Name                        | Action                                                         |
 | ---                         | ---                                                            |
 | `deadgrep-kill-all-buffers` | Kill all open deadgrep buffers.                                |
-| `deadgrep-debug`            | view the `rg` command and environment used in jfklsd fksjf lkdsjfslk jfklsd jfkdsl fjdsklf jdsklf jdskflsd jflkdsf jl |
+| `deadgrep-debug`            | In a results buffer, view the `rg` command, output and environment used. |
